@@ -1,0 +1,62 @@
+[
+ [
+  "ok",
+  "optimum-intel-internal-testing/tiny-stable-diffusion-torch",
+  "loaded"
+ ],
+ [
+  "ok",
+  "peft-internal-testing/tiny_OPTForFeatureExtraction-lora",
+  "loaded"
+ ],
+ [
+  "ok",
+  "optimum-intel-internal-testing/tiny-random-rembert",
+  "loaded"
+ ],
+ [
+  "ok",
+  "fxmarty/speecht5-hifigan-tiny",
+  "loaded"
+ ],
+ [
+  "ok",
+  "optimum-intel-internal-testing/tiny-random-Data2VecVisionModel",
+  "loaded"
+ ],
+ [
+  "ok",
+  "optimum-intel-internal-testing/tiny-random-SwinModel",
+  "loaded"
+ ],
+ [
+  "refused",
+  "Piero2411/YOLOV8s-Barcode-Detection",
+  "refused: Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps onl"
+ ],
+ [
+  "refused",
+  "BnhHo/yolo26n-video-detecter",
+  "refused: Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps onl"
+ ],
+ [
+  "refused",
+  "killuminati1/construction-ppe-yolov8",
+  "refused: Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps onl"
+ ],
+ [
+  "refused",
+  "pyannote/wespeaker-voxceleb-resnet34-LM",
+  "refused: Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps onl"
+ ],
+ [
+  "refused",
+  "Johnli2/ETIC_train",
+  "refused: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torc"
+ ],
+ [
+  "refused",
+  "blackbeedrones/sae-2026-hang-all-yolo26n-seg-v2-960",
+  "refused: Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps onl"
+ ]
+]

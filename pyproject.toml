@@ -1,0 +1,16 @@
+[project]
+name = "stillpickle"
+version = "0.1.0"
+description = "Which popular PyTorch checkpoints are still pickle, and what do they import? A census and a checker"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+stillpickle = "stillpickle.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

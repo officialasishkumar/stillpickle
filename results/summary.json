@@ -1,0 +1,441 @@
+{
+ "snapshot": "2026-12-20",
+ "models": 30000,
+ "downloads_30d": 2982089115,
+ "min_downloads": 2205,
+ "kinds": {
+  "both": 2199,
+  "safetensors-only": 9406,
+  "no-weights": 714,
+  "other-format": 15676,
+  "pickle-only": 2005
+ },
+ "kind_downloads": {
+  "both": 740983579,
+  "safetensors-only": 1120469277,
+  "no-weights": 168530273,
+  "other-format": 663058067,
+  "pickle-only": 289047919
+ },
+ "torch_like": 13610,
+ "by_year": {
+  "2022": {
+   "both": 669,
+   "pickle-only": 909,
+   "safetensors-only": 6
+  },
+  "2023": {
+   "both": 713,
+   "pickle-only": 340,
+   "safetensors-only": 201
+  },
+  "2024": {
+   "pickle-only": 214,
+   "safetensors-only": 1598,
+   "both": 268
+  },
+  "2025": {
+   "safetensors-only": 2674,
+   "both": 337,
+   "pickle-only": 330
+  },
+  "2026": {
+   "safetensors-only": 4927,
+   "both": 212,
+   "pickle-only": 212
+  }
+ },
+ "side_pickles": {
+  "models": 539,
+  "in_safetensors_only": 248
+ },
+ "pickle_only": {
+  "models": 2005,
+  "downloads": 289047919,
+  "scanned": 1878,
+  "verdict": {
+   "loads-with-weights-only": 1785,
+   "not-a-torch-pickle": 68,
+   "refused-by-weights-only": 89,
+   "gated-or-not-scanned": 54,
+   "unreadable-head": 5,
+   "allowed-so-far-head-truncated": 4
+  },
+  "verdict_downloads": {
+   "loads-with-weights-only": 225985148,
+   "not-a-torch-pickle": 35586902,
+   "refused-by-weights-only": 15923106,
+   "gated-or-not-scanned": 11466496,
+   "unreadable-head": 52410,
+   "allowed-so-far-head-truncated": 33857
+  },
+  "container": {
+   "zip": 1616,
+   "legacy": 262
+  },
+  "extra_global_families": [
+   [
+    "torch.nn (pickled modules)",
+    53
+   ],
+   [
+    "ultralytics",
+    44
+   ],
+   [
+    "builtins",
+    20
+   ],
+   [
+    "numpy",
+    15
+   ],
+   [
+    "flair",
+    12
+   ],
+   [
+    "embeddings",
+    6
+   ],
+   [
+    "item2idx_not_encoded",
+    6
+   ],
+   [
+    "omegaconf",
+    6
+   ],
+   [
+    "typing",
+    6
+   ],
+   [
+    "collections",
+    6
+   ],
+   [
+    "torch (other)",
+    5
+   ],
+   [
+    "pyannote",
+    3
+   ],
+   [
+    "torchvision",
+    3
+   ],
+   [
+    "weight",
+    2
+   ],
+   [
+    "list_embedding_0",
+    2
+   ],
+   [
+    "yolov5",
+    2
+   ],
+   [
+    "argparse",
+    2
+   ],
+   [
+    "_io",
+    2
+   ],
+   [
+    "pathlib",
+    2
+   ],
+   [
+    "pyaging",
+    2
+   ],
+   [
+    "lightning",
+    2
+   ],
+   [
+    "dill",
+    1
+   ],
+   [
+    "AnyNode",
+    1
+   ],
+   [
+    "torchmetrics",
+    1
+   ],
+   [
+    "sklearn",
+    1
+   ]
+  ],
+  "family_downloads": {
+   "torch.nn (pickled modules)": 8843839,
+   "ultralytics": 8745763,
+   "builtins": 8037567,
+   "numpy": 1284158,
+   "flair": 730710,
+   "embeddings": 423613,
+   "item2idx_not_encoded": 307097,
+   "omegaconf": 555680,
+   "typing": 555680,
+   "collections": 555680,
+   "torch (other)": 4595043,
+   "pyannote": 4584463,
+   "torchvision": 45859,
+   "weight": 28726,
+   "list_embedding_0": 28726,
+   "yolov5": 11480,
+   "argparse": 12001,
+   "_io": 6596,
+   "pathlib": 5146,
+   "pyaging": 5281,
+   "lightning": 4552,
+   "dill": 1067612,
+   "AnyNode": 213511,
+   "torchmetrics": 46028,
+   "sklearn": 46028
+  },
+  "family_examples": {
+   "torch.nn (pickled modules)": [
+    "Bingsu/adetailer",
+    "Bingsu/yolo-world-mirror",
+    "Ultralytics/YOLOv8"
+   ],
+   "ultralytics": [
+    "Bingsu/adetailer",
+    "Bingsu/yolo-world-mirror",
+    "Ultralytics/YOLOv8"
+   ],
+   "builtins": [
+    "Bingsu/adetailer",
+    "flair/ner-english",
+    "facebook/audioseal"
+   ],
+   "numpy": [
+    "BVRA/MegaDescriptor-T-CNN-288",
+    "BVRA/MegaDescriptor-DINOv2-518",
+    "BVRA/MegaDescriptor-CLIP-336"
+   ],
+   "flair": [
+    "flair/ner-german-large",
+    "flair/ner-english",
+    "flair/ner-english-ontonotes-large"
+   ],
+   "embeddings": [
+    "flair/ner-german-large",
+    "flair/ner-english-ontonotes-large",
+    "flair/ner-english-large"
+   ],
+   "item2idx_not_encoded": [
+    "flair/ner-english",
+    "flair/pos-english",
+    "flair/ner-english-fast"
+   ],
+   "omegaconf": [
+    "facebook/audioseal",
+    "boltzgen/boltzgen-1",
+    "nvidia/EgoHand-v1"
+   ],
+   "typing": [
+    "facebook/audioseal",
+    "boltzgen/boltzgen-1",
+    "nvidia/EgoHand-v1"
+   ],
+   "collections": [
+    "facebook/audioseal",
+    "boltzgen/boltzgen-1",
+    "nvidia/EgoHand-v1"
+   ],
+   "torch (other)": [
+    "pyannote/wespeaker-voxceleb-resnet34-LM",
+    "flair/ner-french",
+    "ivrit-ai/pyannote-segmentation-3.0"
+   ],
+   "pyannote": [
+    "pyannote/wespeaker-voxceleb-resnet34-LM",
+    "pyannote-community/speaker-diarization-community-1",
+    "ivrit-ai/pyannote-segmentation-3.0"
+   ]
+  },
+  "top_extra_globals": [
+   [
+    "torch.nn.modules.container.ModuleList",
+    48
+   ],
+   [
+    "torch.nn.modules.container.Sequential",
+    48
+   ],
+   [
+    "torch.nn.modules.conv.Conv2d",
+    48
+   ],
+   [
+    "torch.nn.modules.activation.SiLU",
+    47
+   ],
+   [
+    "torch.nn.modules.batchnorm.BatchNorm2d",
+    47
+   ],
+   [
+    "torch.nn.modules.upsampling.Upsample",
+    44
+   ],
+   [
+    "ultralytics.nn.modules.conv.Conv",
+    42
+   ],
+   [
+    "torch.nn.modules.pooling.MaxPool2d",
+    41
+   ],
+   [
+    "ultralytics.nn.modules.block.Bottleneck",
+    41
+   ],
+   [
+    "ultralytics.nn.modules.conv.Concat",
+    39
+   ],
+   [
+    "ultralytics.nn.modules.block.SPPF",
+    35
+   ],
+   [
+    "torch.nn.modules.linear.Identity",
+    34
+   ],
+   [
+    "ultralytics.nn.modules.block.DFL",
+    31
+   ],
+   [
+    "ultralytics.nn.modules.head.Detect",
+    30
+   ],
+   [
+    "ultralytics.nn.modules.block.C3k",
+    28
+   ],
+   [
+    "ultralytics.nn.modules.block.C3k2",
+    28
+   ],
+   [
+    "ultralytics.nn.tasks.DetectionModel",
+    27
+   ],
+   [
+    "ultralytics.nn.modules.conv.DWConv",
+    26
+   ],
+   [
+    "ultralytics.nn.modules.block.Attention",
+    25
+   ],
+   [
+    "ultralytics.nn.modules.block.C2PSA",
+    25
+   ],
+   [
+    "ultralytics.nn.modules.block.PSABlock",
+    25
+   ],
+   [
+    "numpy.dtype",
+    15
+   ],
+   [
+    "ultralytics.nn.modules.block.C2f",
+    13
+   ],
+   [
+    "flair.data.Dictionary",
+    12
+   ],
+   [
+    "ultralytics.utils.IterableSimpleNamespace",
+    12
+   ]
+  ],
+  "by_extension": {
+   "bin:allowed-so-far-head-truncated": 3,
+   "bin:gated-or-not-scanned": 31,
+   "bin:loads-with-weights-only": 1521,
+   "bin:not-a-torch-pickle": 60,
+   "bin:refused-by-weights-only": 21,
+   "ckpt:gated-or-not-scanned": 3,
+   "ckpt:loads-with-weights-only": 34,
+   "ckpt:not-a-torch-pickle": 8,
+   "ckpt:refused-by-weights-only": 8,
+   "ckpt:unreadable-head": 2,
+   "pkl:refused-by-weights-only": 2,
+   "pt:gated-or-not-scanned": 15,
+   "pt:loads-with-weights-only": 129,
+   "pt:refused-by-weights-only": 54,
+   "pt:unreadable-head": 3,
+   "pth:allowed-so-far-head-truncated": 1,
+   "pth:gated-or-not-scanned": 5,
+   "pth:loads-with-weights-only": 101,
+   "pth:refused-by-weights-only": 4
+  },
+  "libraries": [
+   [
+    "transformers",
+    1213
+   ],
+   [
+    "none",
+    237
+   ],
+   [
+    "gliner",
+    99
+   ],
+   [
+    "sentence-transformers",
+    50
+   ],
+   [
+    "ultralytics",
+    46
+   ],
+   [
+    "diffusers",
+    39
+   ],
+   [
+    "ctranslate2",
+    30
+   ],
+   [
+    "flair",
+    15
+   ],
+   [
+    "speechbrain",
+    14
+   ],
+   [
+    "cosmos",
+    12
+   ],
+   [
+    "terratorch",
+    12
+   ],
+   [
+    "rwkv",
+    10
+   ]
+  ]
+ }
+}
